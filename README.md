@@ -15,16 +15,16 @@
 <table>
   <tr>
     <td align="center" width="88">
-      <img src="https://raw.githubusercontent.com/github/explore/main/topics/typescript/typescript.png" width="32" height="32" alt="TypeScript"/><br><b>TypeScript</b>
+      <img src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" width="32" height="32" alt="JavaScript"/><br><b>JavaScript</b>
     </td>
     <td align="center" width="88">
-      <img src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" width="32" height="32" alt="JavaScript"/><br><b>JavaScript</b>
+      <img src="https://raw.githubusercontent.com/github/explore/main/topics/php/php.png" width="32" height="32" alt="PHP"/><br><b>PHP</b>
     </td>
     <td align="center" width="88">
       <img src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png" width="32" height="32" alt="Python"/><br><b>Python</b>
     </td>
     <td align="center" width="88">
-      <img src="https://raw.githubusercontent.com/github/explore/main/topics/php/php.png" width="32" height="32" alt="PHP"/><br><b>PHP</b>
+      <img src="https://raw.githubusercontent.com/github/explore/main/topics/go/go.png" width="48" height="48" alt="Golang"/><br><b>Go</b>
     </td>
     <td align="center" width="88">
       <img src="https://raw.githubusercontent.com/github/explore/main/topics/java/java.png" width="32" height="32" alt="Java"/><br><b>Java</b>
@@ -38,13 +38,13 @@
       <img src="https://raw.githubusercontent.com/github/explore/main/topics/react/react.png" width="32" height="32" alt="React"/><br><b>React</b>
     </td>
     <td align="center" width="88">
-      <img src="https://raw.githubusercontent.com/github/explore/main/topics/vue/vue.png" width="32" height="32" alt="Vue.js"/><br><b>Vue.js</b>
+      <img src="https://raw.githubusercontent.com/github/explore/main/topics/laravel/laravel.png" width="32" height="32" alt="Laravel"/><br><b>Laravel</b>
     </td>
     <td align="center" width="88">
       <img src="https://raw.githubusercontent.com/github/explore/main/topics/tailwind/tailwind.png" width="32" height="32" alt="Tailwind"/><br><b>Tailwind</b>
     </td>
     <td align="center" width="88">
-      <img src="https://raw.githubusercontent.com/github/explore/main/topics/laravel/laravel.png" width="32" height="32" alt="Laravel"/><br><b>Laravel</b>
+      <img src="https://raw.githubusercontent.com/github/explore/main/topics/vue/vue.png" width="32" height="32" alt="Vue.js"/><br><b>Vue.js</b>
     </td>
   </tr>
 </table>
@@ -52,19 +52,16 @@
 <table>
   <tr>
     <td align="center" width="88">
-      <img src="https://raw.githubusercontent.com/github/explore/main/topics/postgresql/postgresql.png" width="32" height="32" alt="PostgreSQL"/><br><b>PostgreSQL</b>
-    </td>
-    <td align="center" width="88">
-      <img src="https://raw.githubusercontent.com/github/explore/main/topics/mongodb/mongodb.png" width="32" height="32" alt="MongoDB"/><br><b>MongoDB</b>
-    </td>
-    <td align="center" width="88">
       <img src="https://raw.githubusercontent.com/github/explore/main/topics/mysql/mysql.png" width="32" height="32" alt="MySQL"/><br><b>MySQL</b>
     </td>
     <td align="center" width="88">
-      <img src="https://raw.githubusercontent.com/github/explore/main/topics/supabase/supabase.png" width="32" height="32" alt="Supabase"/><br><b>Supabase</b>
+      <img src="https://raw.githubusercontent.com/github/explore/main/topics/postgresql/postgresql.png" width="32" height="32" alt="PostgreSQL"/><br><b>PostgreSQL</b>
+    </td>
     </td>
     <td align="center" width="88">
       <img src="https://raw.githubusercontent.com/github/explore/main/topics/firebase/firebase.png" width="32" height="32" alt="Firebase"/><br><b>Firebase</b>
+    <td align="center" width="88">
+      <img src="https://raw.githubusercontent.com/github/explore/main/topics/supabase/supabase.png" width="32" height="32" alt="Supabase"/><br><b>Supabase</b>
     </td>
   </tr>
 </table>
